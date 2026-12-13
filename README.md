@@ -1,3 +1,12 @@
+<!-- kader-portfolio:begin -->
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/portfolio/cover-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/portfolio/cover-light.svg"><img src=".github/portfolio/cover-light.svg" alt="OpenCode Configurator | Developer environment setup" width="100%"></picture></p>
+
+Cross-platform setup and configuration for OpenCode, MCP servers, skills and plugins.
+
+[Portfolio](https://birkankader.com)
+
+<!-- kader-portfolio:end -->
+
 # Opencode Configurator
 
 [Opencode](https://opencode.ai) için platform bağımsız kurulum ve yapılandırma
